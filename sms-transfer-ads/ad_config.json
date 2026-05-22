@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "ads": [
+    {
+      "id": "default-support",
+      "enabled": true,
+      "title": "支持 SMS 转发助手",
+      "description": "了解项目使用说明、更新记录和反馈入口。",
+      "imageUrl": "https://oppsip.github.io/sms-transfer-ads/images/default-banner.png",
+      "actionUrl": "https://github.com/oppsip/sms_transfer",
+      "actionText": "查看项目",
+      "priority": 10,
+      "startTime": "2026-01-01T00:00:00+08:00",
+      "endTime": "2099-12-31T23:59:59+08:00"
+    }
+  ]
+}
